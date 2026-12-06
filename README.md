@@ -28,6 +28,7 @@ public and keyless.
 python3 -m venv venv
 ./venv/bin/pip install -r requirements.txt
 ./venv/bin/pip install pytest          # only needed for tests
+chmod +x run.sh
 ./run.sh start                         # start in background (paper mode)
 ./run.sh                               # status (mode, equity, positions, feeds, last log lines)
 ./run.sh stop
