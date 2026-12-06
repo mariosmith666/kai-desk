@@ -1,0 +1,12 @@
+__pycache__/
+venv/
+.venv/
+*.pyc
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+*.pid
+dashboard_data.json
+run-history/
+.env
